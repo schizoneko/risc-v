@@ -1,0 +1,21 @@
+Sat Sep 06 07:51:45 +07 2025
+Trace back: can't read "_ordery(2)": no such element in array
+    while executing
+"foreach tb $_ordery($y) {
+	    lappend orderx($tbX($tb)) $tb
+	}"
+    (object "::.dockbar" method "::mtiwidgets::Dockbar::redoPack" body line 33)
+    invoked from within
+"redoPack again"
+    ("eval" body line 1)
+    invoked from within
+"eval $args"
+    (object "::.dockbar" method "::mtiwidgets::Dockbar::_delayedEval" body line 3)
+    invoked from within
+"::.dockbar _delayedEval redoPack again"
+    (in namespace inscope "::mtiwidgets::Dockbar" script line 1)
+    invoked from within
+"namespace inscope ::mtiwidgets::Dockbar ::.dockbar _delayedEval redoPack again"
+    ("after" script)
+  <2:/home/srnk/HUST/Tools/questasim/linux_x86_64/tk8.6/bgerror.tcl:106: ::tkerror {can't read "_ordery(2)": no such element in array}
+  <1:eval:1: ::tk::dialog::error::bgerror {can't read "_ordery(2)": no such element in array}
